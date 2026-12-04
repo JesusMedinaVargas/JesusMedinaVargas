@@ -13,13 +13,16 @@ SMR completed · Cisco CCNA training · DAM in progress · Open to opportunities
 
 </div>
 
-<!-- CONTACTO: cambia TU_CORREO y TU_LINKEDIN, y luego borra esta línea y la de la flecha final
 
 <div align="center">
 
-<a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/EMAIL-f472b6?style=for-the-badge" alt="Email" /></a>
-<a href="TU_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-22d3ee?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:jmedvar0512@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Contactar-f472b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+
+  <a href="https://www.linkedin.com/in/jesús-medina-vargas-5ba655385/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Mi%20perfil-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 
 </div>
 
--->
