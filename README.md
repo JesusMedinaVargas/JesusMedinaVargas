@@ -4,7 +4,14 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,windows,linux,ubuntu,git,github,vscode&theme=dark&perline=10" alt="Java, Python, HTML, CSS, Windows, Linux, Ubuntu, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=java,python,html,css,mysql,windows,linux,ubuntu,git,github,vscode&theme=dark&perline=11" alt="Java, Python, HTML, CSS, MySQL, Windows, Linux, Ubuntu, Git, GitHub, VS Code" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CCNA" />
+<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-Redes-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+<img src="https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/MySQL%20Workbench-Modelado-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench" />
 
 <br/><br/>
 
